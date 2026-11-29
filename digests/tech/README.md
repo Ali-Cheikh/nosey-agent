@@ -94,3 +94,4 @@
 - [Tuesday, November 24, 2026](./2026-11-24.md) — 15 stories
 - [Wednesday, November 25, 2026](./2026-11-25.md) — 15 stories
 - [Friday, November 27, 2026](./2026-11-27.md) — 15 stories
+- [Sunday, November 29, 2026](./2026-11-29.md) — 15 stories
