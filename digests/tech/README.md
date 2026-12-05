@@ -99,3 +99,4 @@
 - [Wednesday, December 2, 2026](./2026-12-02.md) — 15 stories
 - [Thursday, December 3, 2026](./2026-12-03.md) — 10 stories
 - [Friday, December 4, 2026](./2026-12-04.md) — 10 stories
+- [Saturday, December 5, 2026](./2026-12-05.md) — 10 stories
