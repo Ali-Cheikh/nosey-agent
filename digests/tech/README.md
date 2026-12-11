@@ -104,3 +104,4 @@
 - [Monday, December 7, 2026](./2026-12-07.md) — 12 stories
 - [Wednesday, December 9, 2026](./2026-12-09.md) — 10 stories
 - [Thursday, December 10, 2026](./2026-12-10.md) — 11 stories
+- [Friday, December 11, 2026](./2026-12-11.md) — 10 stories
