@@ -122,3 +122,4 @@
 - [Tuesday, December 29, 2026](./2026-12-29.md) — 13 stories
 - [Thursday, December 31, 2026](./2026-12-31.md) — 13 stories
 - [Friday, January 1, 2027](./2027-01-01.md) — 10 stories
+- [Saturday, January 2, 2027](./2027-01-02.md) — 12 stories
